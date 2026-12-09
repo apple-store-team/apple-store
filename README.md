@@ -1,8 +1,27 @@
 # 🍎 Apple Store 2026 — Interactive E-Commerce Web Application
 
-A responsive, bilingual (**Arabic RTL / English LTR**), dual-currency (**EGP / USD**) e-commerce web application built with **HTML5**, **CSS3**, and **Vanilla JavaScript** for a Management Information Systems (**MIS**) project. 🚀
+A responsive, bilingual (**Arabic RTL / English LTR**), dual-currency (**EGP / USD**) e-commerce web application built with **HTML5**, **CSS3**, and **Vanilla JavaScript** for the **Information Technology Infrastructure** course — AI-Powered Creative Project, **Track C: AI-Assisted Website** (Information Systems & Computers Department). 🚀
 
 🔗 **Live Demo:** https://apple-store-team.github.io/apple-store/
+
+---
+
+## 👥 Team Members
+
+| # | Name | Seat No. | Section |
+|:-:|:--|:-:|:-:|
+| 1 | Mohamed Yasser Mohamed | 26152 | English |
+| 2 | Youssef Osman Radwan | 26171 | English |
+| 3 | Belal Ragab Mohamed | 48569 | Arabic |
+| 4 | Retaj Hisham Fathy Mahmoud | 48606 | Arabic |
+| 5 | Rahma Hisham Zaki | 48504 | Arabic |
+| 6 | Jana Taher Hassan | 48619 | Arabic |
+| 7 | Haneen El-Sayed Abdel-Aziz | 48561 | Arabic |
+| 8 | Ghada Ragab Badawy Arafa | 48564 | Arabic |
+| 9 | Rewan Ashraf Fekry | 48597 | Arabic |
+| 10 | Samia Mostafa | 48611 | Arabic |
+
+**Total number of team members:** 10
 
 ---
 
@@ -23,7 +42,7 @@ apple-store/
 ├── 🛒 cart.html                   # Shopping cart, quantity management, and order checkout receipt
 ├── ❤️ wishlist.html               # Saved favorite devices (localStorage persistence)
 ├── 📦 orders.html                 # Customer order history & tracking dashboard
-├── ℹ️ about.html                  # Project overview and MIS system features
+├── ℹ️ about.html                  # Project overview and system features
 ├── 📞 contact.html                # Customer support & inquiry form
 ├── ❓ faq.html                    # Frequently Asked Questions (interactive accordion)
 ├── 📄 README.md                   # Setup and running instructions
