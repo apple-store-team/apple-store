@@ -115,9 +115,9 @@ window.LANG_EN = {
   toastAddedCompare: "Added to comparison list",
   toastCompareFull: "Maximum 3 devices can be compared",
   toastOutOfStock: "Sorry, this finish is currently out of stock",
-  aboutBadge: "Management Information Systems (MIS) Project",
+  aboutBadge: "Information Technology Infrastructure Project",
   aboutTitle: "Crafting a Digital Retail Experience Worthy of Apple",
-  aboutDesc: "This e-commerce platform was engineered as an applied MIS project demonstrating inventory management, smart search and filtering, bilingual UX, and order processing for Apple's 2026 ecosystem.",
+  aboutDesc: "This e-commerce platform was engineered as an applied Information Technology Infrastructure project demonstrating inventory management, smart search and filtering, bilingual UX, and order processing for Apple's 2026 ecosystem.",
   featWarrantyTitle: "Official Apple Warranty",
   featWarrantyDesc: "All devices include a 1-year international and local warranty with certified technical support.",
   featCompareTitle: "Fast Delivery",
@@ -129,5 +129,5 @@ window.LANG_EN = {
   statDevices: "2026 Apple Models",
   statOriginal: "Certified Genuine Devices",
   statSupport: "Customer & Tech Support",
-  footerTagline: "MIS Graduation / Course Project — Interactive E-Commerce Platform."
+  footerTagline: "Information Technology Infrastructure Course Project — Interactive E-Commerce Platform."
 };
